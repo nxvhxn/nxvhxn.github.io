@@ -40,6 +40,9 @@
   footer { background:var(--light); text-align:center; padding:20px; color:var(--mid); font-size:.9rem; }
   a { color:var(--accent); }
   .back { display:inline-block; margin-bottom:10px; }
+  .about-top { display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap; }
+  .headshot { width:260px; max-width:100%; border-radius:12px; border:3px solid var(--gold); }
+  .about-top > div { flex:1; min-width:260px; }
 </style>
 </head>
 <body>
@@ -89,8 +92,13 @@
 <!-- ==================== ABOUT ==================== -->
 <section id="about" class="page">
   <h1>About Me</h1>
+  <div class="about-top">
+    <img class="headshot" src="images/headshot.jpg" alt="Nathan Deng in a blue suit and red tie">
+    <div>
   <p>I'm Nathan Deng, a mechanical engineering major at CU Boulder with a minor in Engineering Management. I expect to graduate in May 2030 and currently hold a 3.4 GPA.</p>
   <p>I chose engineering because math and science are my strongest subjects, and I enjoy working through complex problems. I like struggling with a problem for a while and then feeling it finally click. My thinking is straightforward, and I do best on problems that have a clear right or wrong answer.</p>
+    </div>
+  </div>
 
   <h2>Career Goals</h2>
   <ul>

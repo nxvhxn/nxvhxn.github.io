@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Deng | Engineering Portfolio</title>
+<style>
+  :root { --gold:#CFB87C; --dark:#1f2933; --mid:#52606d; --light:#f5f7fa; --accent:#2b6cb0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",Arial,sans-serif; color:var(--dark); line-height:1.65; background:#fff; }
+  header { background:var(--dark); color:#fff; position:sticky; top:0; z-index:10; }
+  .bar { max-width:1000px; margin:auto; padding:14px 20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+  .logo { font-weight:700; font-size:1.2rem; }
+  nav a { color:#fff; text-decoration:none; margin-left:18px; padding-bottom:4px; font-size:.95rem; }
+  nav a:hover, nav a.active { border-bottom:2px solid var(--gold); }
+  main { max-width:1000px; margin:auto; padding:30px 20px 60px; }
+  .page { display:none; }
+  .page.show { display:block; }
+  h1 { font-size:2rem; margin-top:0; }
+  h2 { margin-top:2rem; border-bottom:2px solid var(--gold); padding-bottom:4px; }
+  h3 { margin-bottom:4px; }
+  .hero { background:var(--light); border-radius:10px; padding:40px 30px; margin-bottom:20px; }
+  .hero p { font-size:1.1rem; color:var(--mid); max-width:680px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:10px 20px; border-radius:6px; text-decoration:none; margin:6px 8px 0 0; font-weight:600; }
+  .btn.alt { background:#fff; color:var(--accent); border:2px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+  .card { border:1px solid #d9e2ec; border-radius:10px; overflow:hidden; background:#fff; }
+  .card .body { padding:16px; }
+  .card img { width:100%; display:block; aspect-ratio:16/10; object-fit:cover; }
+  .banner { aspect-ratio:16/10; display:flex; align-items:center; justify-content:center; background:var(--dark); color:var(--gold); font-weight:700; font-size:1.1rem; }
+  .tag { display:inline-block; background:var(--light); border-radius:20px; padding:2px 12px; font-size:.8rem; margin:2px 4px 2px 0; color:var(--mid); }
+  .figure { margin:16px 0; }
+  .figure img { width:100%; display:block; border-radius:8px; }
+  .gallery .figure img { aspect-ratio:4/3; object-fit:cover; }
+  .figure figcaption { font-size:.9rem; color:var(--mid); padding-top:6px; }
+  video { width:100%; border-radius:8px; background:#000; display:block; }
+  .callout { background:#fffbea; border-left:5px solid var(--gold); padding:12px 18px; border-radius:4px; }
+  .resume-item { margin-bottom:14px; }
+  .when { color:var(--mid); font-size:.9rem; }
+  footer { background:var(--light); text-align:center; padding:20px; color:var(--mid); font-size:.9rem; }
+  a { color:var(--accent); }
+  .back { display:inline-block; margin-bottom:10px; }
+</style>
+</head>
+<body>
+
+<!--
+  ADDING A FUTURE PROJECT
+  1. In the Projects page, copy one <article class="card"> and change the text and the link (href="#project-NEW").
+  2. Copy a whole <section id="project-rube" class="page"> block, rename its id to project-NEW, and edit the text.
+  3. Put the project's photos in the images folder and videos in the videos folder.
+-->
+
+<header>
+  <div class="bar">
+    <div class="logo">Nathan Deng</div>
+    <nav id="nav">
+      <a href="#home" data-p="home">Home</a>
+      <a href="#about" data-p="about">About Me</a>
+      <a href="#resume" data-p="resume">Résumé</a>
+      <a href="#projects" data-p="projects">Projects</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ==================== HOME ==================== -->
+<section id="home" class="page">
+  <div class="hero">
+    <h1>Hi, I'm Nathan Deng.</h1>
+    <p>I'm a mechanical engineering student at the University of Colorado Boulder. I enjoy solving hard math and science problems, and I'm aiming for a career in design and manufacturing.</p>
+    <a class="btn" href="#project-airhockey">See My Final Project</a>
+    <a class="btn alt" href="#resume">View Résumé</a>
+  </div>
+  <h2>Featured Project</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="images/airhockey-final.jpg" alt="The finished Miracle on Acrylic air hockey table at the Engineering Expo">
+      <div class="body">
+        <h3>Miracle on Acrylic: DIY Air Hockey Table</h3>
+        <p>A low-cost, trunk-portable air hockey table powered by a shop vac, built by a team of five and presented at the CU Boulder IDE Engineering Expo.</p>
+        <a href="#project-airhockey">Read the full project →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about" class="page">
+  <h1>About Me</h1>
+  <p>I'm Nathan Deng, a mechanical engineering major at CU Boulder with a minor in Engineering Management. I expect to graduate in May 2030 and currently hold a 3.4 GPA.</p>
+  <p>I chose engineering because math and science are my strongest subjects, and I enjoy working through complex problems. I like struggling with a problem for a while and then feeling it finally click. My thinking is straightforward, and I do best on problems that have a clear right or wrong answer.</p>
+
+  <h2>Career Goals</h2>
+  <ul>
+    <li>Work in manufacturing and oversee production and logistics, with the long-term goal of managing a factory.</li>
+    <li>At the entry level, take any role in design and manufacturing.</li>
+    <li>I'm interested in designing electric vehicles and possibly running stress-test simulations.</li>
+    <li>I'm open to a wide range of internships. I have no engineering work experience yet, so any internship would be a valuable first step.</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <p>
+    <span class="tag">C++</span>
+    <span class="tag">Onshape (basic CAD modeling and drawing)</span>
+    <span class="tag">Laser cutting</span>
+  </p>
+
+  <h2>Languages</h2>
+  <p>English</p>
+
+  <h2>Connect</h2>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/nathan-deng-3a498827b" target="_blank" rel="noopener">linkedin.com/in/nathan-deng-3a498827b</a></p>
+</section>
+
+<!-- ==================== RESUME ==================== -->
+<section id="resume" class="page">
+  <h1>Résumé</h1>
+  <a class="btn" href="Nathan_Deng_Resume.pdf" target="_blank" rel="noopener">⬇ Download PDF Résumé</a>
+
+  <h2>Education</h2>
+  <div class="resume-item">
+    <strong>University of Colorado Boulder</strong><br>
+    B.S. Mechanical Engineering, Minor in Engineering Management
+    <div class="when">Expected graduation: May 2030 | GPA: 3.4</div>
+    <div>Relevant coursework: Intro Engineering Design (GEEN 1400), Calculus III (APPM 2350), Physics 1 (PHYS 1110), Intro Programming in C++ (CSCI 1300)</div>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="resume-item">
+    <strong>Miracle on Acrylic: DIY Air Hockey Table</strong> (GEEN 1400 Final Project, IDE Engineering Expo)
+    <div class="when">Team of 5 | Fall 2026</div>
+    <ul>
+      <li>Calculated that a 13 g puck needs about 24 Pa of air pressure to float, and set a 100 to 200 Pa design target for a safety margin of about 4x.</li>
+      <li>Used the orifice flow equation to size the air-hole pattern (820 holes) in the acrylic playing surface for a 33 CFM shop vac.</li>
+      <li>Built the 2x4 wooden frame and air plenum chamber as one of four teammates who shared the construction work.</li>
+      <li>Presented the finished, car-trunk-portable table at the CU Boulder IDE Engineering Expo.</li>
+    </ul>
+  </div>
+  <div class="resume-item">
+    <strong>Rube Goldberg Machine</strong> (GEEN 1400 Intro Project)
+    <div class="when">Team of 6 | Fall 2026</div>
+    <ul>
+      <li>Made the pulley that held a rock suspended over a button, and built the structure that housed it, as part of a team chain-reaction machine that launches a cupcake with a trebuchet.</li>
+    </ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <ul>
+    <li><strong>Programming:</strong> C++</li>
+    <li><strong>CAD:</strong> Basic modeling and drawing in Onshape</li>
+    <li><strong>Fabrication:</strong> Laser cutting, wooden frame construction</li>
+  </ul>
+
+  <h2>Languages</h2>
+  <p>English</p>
+</section>
+
+<!-- ==================== PROJECTS (list page) ==================== -->
+<section id="projects" class="page">
+  <h1>Projects</h1>
+  <p>Engineering work from my first semester at CU Boulder. I'll add more as I build my experience.</p>
+  <div class="grid">
+
+    <!-- COPY THIS CARD to add a new project -->
+    <article class="card">
+      <img src="images/airhockey-final.jpg" alt="The finished air hockey table">
+      <div class="body">
+        <h3>Miracle on Acrylic: DIY Air Hockey Table</h3>
+        <span class="tag">GEEN 1400 Final Project</span><span class="tag">Engineering Expo</span>
+        <p>A portable, low-cost air hockey table powered by a shop vac.</p>
+        <a href="#project-airhockey">View project →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="banner">▶ Demo video inside</div>
+      <div class="body">
+        <h3>Rube Goldberg Machine</h3>
+        <span class="tag">GEEN 1400 Intro Project</span>
+        <p>A team-built chain-reaction machine that launches a cupcake with a trebuchet.</p>
+        <a href="#project-rube">View project →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ==================== FINAL PROJECT PAGE (Part 2) ==================== -->
+<section id="project-airhockey" class="page">
+  <a class="back" href="#projects">← Back to Projects</a>
+  <h1>Miracle on Acrylic: DIY Air Hockey Table</h1>
+  <p>
+    <span class="tag">GEEN 1400 Final Design Project</span>
+    <span class="tag">CU Boulder IDE Engineering Expo</span>
+    <span class="tag">Team of 5</span>
+    <span class="tag">My role: frame construction and airflow calculations</span>
+  </p>
+
+  <figure class="figure">
+    <img src="images/airhockey-final.jpg" alt="The finished Miracle on Acrylic air hockey table at the Engineering Expo">
+    <figcaption>The finished table at the Engineering Expo, with the 3D-printed goals and strikers, and the scoreboard box on the front.</figcaption>
+  </figure>
+
+  <h2>The Problem</h2>
+  <p><strong>Goal:</strong> Build an affordable air hockey table that is easy to transport and easy to power.</p>
+  <p><strong>Who it's for:</strong> Able-bodied college students, young adults, and anyone who wants to play air hockey without hauling a full-size table across town.</p>
+  <h3>Our Design Criteria</h3>
+  <ul>
+    <li><strong>Budget:</strong> stay under $300. Our estimated total cost was about $204.</li>
+    <li><strong>Digital scorekeeping</strong> on the table itself.</li>
+    <li><strong>Portability:</strong> small enough to fit in a car trunk.</li>
+    <li><strong>Cheap production:</strong> materials from a hardware store like Home Depot.</li>
+    <li><strong>Just enough air pressure</strong> to lift the puck.</li>
+    <li><strong>Durability:</strong> strong enough to survive an intense game.</li>
+  </ul>
+
+  <h2>Our Design Solution</h2>
+  <p>Our table has a wooden frame built from 2x4 planks, with a hollow plenum chamber inside. A plenum is an enclosed box that fills with air under pressure. The top of the table is an acrylic playing surface with small holes in it. A shop vac plugs straight into an opening cut into the chamber and pushes air through the holes. That air forms a thin cushion that lets the puck glide with very little friction.</p>
+
+  <h3>See It Work</h3>
+  <video controls muted playsinline preload="metadata" aria-label="Air hockey table demo">
+    <source src="videos/airhockey-demo.mp4" type="video/mp4">
+  </video>
+  <p class="when">A 4-second demo of the table in action.</p>
+
+  <figure class="figure">
+    <img src="images/airhockey-cad.jpg" alt="CAD model of the plenum chamber with the playing surface and air intake labeled">
+    <figcaption>CAD model of the plenum chamber, showing the playing surface on top and the air intake.</figcaption>
+  </figure>
+
+  <h3>Key Features</h3>
+  <ul>
+    <li><strong>Acrylic playing surface:</strong> A smooth surface with a pattern of air holes that lifts the puck.</li>
+    <li><strong>Wooden plenum frame:</strong> Built from 2x4s and wood glue, and designed to hold pressurized air.</li>
+    <li><strong>Plug-in air supply:</strong> Because the inlet is simply an opening cut into the box, any shop vac or similar blower works.</li>
+    <li><strong>3D-printed pucks and strikers:</strong> Quick and cheap to produce.</li>
+    <li><strong>Electronic scoreboard:</strong> An Arduino drives an LCD screen. A scorekeeper presses buttons to update each player's score.</li>
+  </ul>
+  <h3>Engineering Decisions</h3>
+  <ul>
+    <li><strong>Shop vac air supply:</strong> Using an air source people already own kept cost low and kept the table portable.</li>
+    <li><strong>Simple scoring system:</strong> We kept the wiring and code simple so it was easy to build and reliable. The tradeoff is that it needs a person to keep score.</li>
+    <li><strong>Two-sheet acrylic top:</strong> The laser cutter was too small for one large sheet, so the surface is two 1/8-inch acrylic sheets glued together. The center seam is a weak point, so we added 1-inch acrylic strips under it for extra support and more surface for the adhesive.</li>
+    <li><strong>Common materials:</strong> Everything can be bought at a hardware store, so anyone can build one. The frame mostly takes a lot of wood glue and patience.</li>
+  </ul>
+
+  <h3>Challenges and What We Changed</h3>
+  <ul>
+    <li><strong>Wrong acrylic size:</strong> We ordered 22 x 21 inch sheets instead of 21 x 21. They were too big for the frame, so we laser cut the extra off and reused the leftover strips to support the center seam.</li>
+    <li><strong>Hole layout:</strong> Our early calculation called for more than 900 holes but ignored clearance to the edges. We re-laid out the grid as 41 x 20 with 1 inch of clearance, which gave 820 holes.</li>
+    <li><strong>Pyramid insert and frame:</strong> We first planned a pyramid-shaped acrylic insert to guide air up to the holes, but the pieces would not glue in reliably. The long frame boards had also been cut to 44 inches instead of 45 because of a measurement miscommunication. We scrapped the pyramid insert and built a completely new frame.</li>
+    <li><strong>Adhesives:</strong> Silicone caulk would not bond wood to acrylic. We used superglue and wood glue for the structural joints, and used the caulk only to seal cracks so the chamber is airtight.</li>
+    <li><strong>Goal height:</strong> The first 3D-printed goals sat higher than the playing surface, so we reprinted them to fit.</li>
+  </ul>
+
+  <h3>What We Would Improve</h3>
+  <ul>
+    <li>Reduce the noise of the blower, and look at a different air source.</li>
+    <li>Add more supports under the acrylic surface so it can handle even the most intense matches.</li>
+    <li>Make the goals wider so the puck is easier to score.</li>
+  </ul>
+
+  <h2>My Contributions</h2>
+  <div class="callout">
+    <strong>In short:</strong> I did the airflow math that sized the table's air holes, and I helped build the wooden frame.
+  </div>
+  <ul>
+    <li><strong>Engineering analysis:</strong> I used the pressure equation to find the pressure needed to lift the 13 g puck (about 24 Pa). I then used the orifice flow equation to work out how many air holes we needed, how large they should be, and how far apart to space them. The full worked math is below.</li>
+    <li><strong>Frame construction:</strong> Four of us shared the work of building the wooden frame equally, and I was one of them. One other teammate built the electronic scoring system.</li>
+    <li><strong>Teamwork:</strong> I made a point of communicating plans and roles clearly, and I raised concerns with teammates directly and respectfully when work was falling behind.</li>
+  </ul>
+
+  <h3>The Math Behind the Air</h3>
+  <p>The puck floats when the air pressure under it equals its weight per unit of area. Then the holes must let through enough air to hold that pressure.</p>
+  <ol>
+    <li><strong>Puck weight:</strong> W = m × g = 0.013 kg × 9.81 m/s² ≈ 0.128 N</li>
+    <li><strong>Puck bottom area:</strong> A = π r² = π × (0.04128 m)² ≈ 0.00535 m²</li>
+    <li><strong>Pressure to float:</strong> P = W ÷ A ≈ 24 Pa</li>
+    <li><strong>Design target:</strong> 100 to 200 Pa. At 100 Pa the lifting force is about 0.54 N, roughly 4 times the puck's weight. That margin covers air leaks and uneven spots on the surface.</li>
+    <li><strong>Air through the holes (orifice flow equation):</strong> Q = Cd × A<sub>holes</sub> × √(2P ÷ ρ), where Cd = 0.6 (discharge coefficient) and ρ = 1.2 kg/m³ (air density).</li>
+    <li><strong>First estimate:</strong> 924 holes, each 1/16 inch in diameter, give A<sub>holes</sub> ≈ 0.00183 m². At 100 Pa that is about 30 CFM.</li>
+    <li><strong>Final layout:</strong> After adding edge clearance, we used 820 holes of the same size, so A<sub>holes</sub> ≈ 0.00162 m². At 100 Pa that is about 27 CFM. Airflow grows with the square root of pressure, so our 33 CFM shop vac would hold the chamber near 150 Pa, inside our 100 to 200 Pa target.</li>
+  </ol>
+  <p class="when">These are calculated estimates under ideal conditions. The first estimate comes from our Critical Design Review paper, written before the final build.</p>
+  <a class="btn alt" href="documents/CDR_Technical_Paper.pdf" target="_blank" rel="noopener">Read the Critical Design Review paper (PDF, written before the final build)</a>
+
+  <h2>Skills I Developed</h2>
+  <p>
+    <span class="tag">Applying fluid and pressure equations</span>
+    <span class="tag">Wooden frame construction</span>
+    <span class="tag">Team communication</span>
+    <span class="tag">Resolving conflict</span>
+    <span class="tag">Persistence</span>
+  </p>
+
+  <h2>What I Learned</h2>
+  <ul>
+    <li><strong>About engineering design:</strong> Things rarely go as planned. This was my first real engineering project and my first time going through the design iteration process. It was the closest thing to working as an engineer that I have experienced, and it taught me lessons a physics or calculus class can't.</li>
+    <li><strong>About problem-solving:</strong> When a design doesn't work the way you expected, you have to keep working at it with your team, especially when it's frustrating.</li>
+    <li><strong>About teamwork:</strong> With very little time, clear communication about plans and roles keeps work efficient. When a teammate isn't meeting expectations, you can raise it calmly and reach a resolution without escalating the conflict. A team is only as strong as its weakest link, so I try to pull my weight and also help anyone who is struggling.</li>
+    <li><strong>How I grew as an engineer:</strong> I learned to put the group's goals ahead of my own and to keep relationships strong and communication open. This project made me even more committed to a career in engineering.</li>
+  </ul>
+
+  <h2>Building It: Photo Documentation</h2>
+  <div class="grid gallery">
+    <figure class="figure"><img src="images/airhockey-gluing.jpg" alt="Teammates gluing and clamping the wooden frame"><figcaption>Gluing and clamping the wooden frame as a team.</figcaption></figure>
+    <figure class="figure"><img src="images/airhockey-clamped.jpg" alt="Wooden frame held with clamps while the glue dries"><figcaption>Clamps hold the frame together while the wood glue sets.</figcaption></figure>
+    <figure class="figure"><img src="images/airhockey-frame.jpg" alt="Finished wooden frame with plywood base"><figcaption>The finished frame with its plywood base, before the playing surface was added.</figcaption></figure>
+    <figure class="figure"><img src="images/airhockey-surface.jpg" alt="Two acrylic sheets with air holes set into the frame"><figcaption>The two acrylic sheets with air holes, set into the frame.</figcaption></figure>
+    <figure class="figure"><img src="images/airhockey-parts.jpg" alt="Acrylic surface with the 3D-printed goals and wood trim pieces on top"><figcaption>The acrylic surface with the 3D-printed goals and wood trim pieces laid on top.</figcaption></figure>
+  </div>
+
+  <h2>Engineering Expo Poster</h2>
+  <figure class="figure">
+    <a href="images/expo-poster.jpg" target="_blank" rel="noopener"><img src="images/expo-poster.jpg" alt="Our Engineering Expo poster: goal, criteria, cost breakdown, components, CAD, block flow, circuit diagram, and future improvements"></a>
+    <figcaption>Our team's Engineering Expo poster, with the goal, design criteria, cost breakdown, CAD, block flow diagram, and circuit diagram. Click to enlarge.</figcaption>
+  </figure>
+</section>
+
+<!-- ==================== RUBE GOLDBERG PAGE ==================== -->
+<section id="project-rube" class="page">
+  <a class="back" href="#projects">← Back to Projects</a>
+  <h1>Rube Goldberg Machine</h1>
+  <p>
+    <span class="tag">GEEN 1400 Intro Project</span>
+    <span class="tag">Team of 6</span>
+    <span class="tag">Fall 2026</span>
+    <span class="tag">My role: pulley and its supporting structure</span>
+  </p>
+
+  <video controls playsinline preload="metadata" aria-label="Rube Goldberg machine demo">
+    <source src="videos/rube-goldberg.mp4" type="video/mp4">
+  </video>
+  <p class="when">The machine running start to finish.</p>
+
+  <h2>Overview</h2>
+  <p>This intro project was assigned at the start of the semester to show what each of us already knew. The task was simple: launch a cupcake. The challenge was to do it in as complex a way as possible. Our group of six used DC motors, breadboard circuits, 3D-printed parts, and laser-cut components.</p>
+
+  <h2>My Contribution</h2>
+  <div class="callout">I made the pulley that held the rock suspended over the button, and I built the structure that housed that pulley.</div>
+
+  <h2>How It Works</h2>
+  <ol>
+    <li>We ignite a string taped to the table. A rock hangs from the other end of the string.</li>
+    <li>The string snaps, and the rock drops onto a button.</li>
+    <li>The button powers a DC motor that turns a serrated rod. The rod shoots forward and knocks over a cup of marbles.</li>
+    <li>The marbles spill onto a ramp and roll down a track into a 3D-printed water wheel, transferring their energy to the wheel.</li>
+    <li>Two metal rods on the wheel touch two metal contacts at the end of the track. This completes a circuit that runs a motor with propellers.</li>
+    <li>The propellers blow out the candle on the cupcake. At the same moment, the wheel knocks over a ruler, which tips a weight off the table.</li>
+    <li>The falling weight releases the trebuchet-style catapult, and the cupcake is flung.</li>
+  </ol>
+</section>
+
+</main>
+
+<footer>© 2026 Nathan Deng · University of Colorado Boulder · <a href="https://www.linkedin.com/in/nathan-deng-3a498827b" target="_blank" rel="noopener">LinkedIn</a></footer>
+
+<script>
+  // Page switcher: shows the section that matches the URL hash (#about, #projects, ...)
+  function show() {
+    var id = (location.hash || "#home").slice(1);
+    var found = false;
+    document.querySelectorAll(".page").forEach(function (p) {
+      var on = p.id === id; p.classList.toggle("show", on); if (on) found = true;
+    });
+    if (!found) document.getElementById("home").classList.add("show");
+    var navId = id.indexOf("project-") === 0 ? "projects" : id;
+    document.querySelectorAll("#nav a").forEach(function (a) {
+      a.classList.toggle("active", a.getAttribute("data-p") === navId);
+    });
+    document.querySelectorAll("video").forEach(function (v) { v.pause(); });
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+</script>
+</body>
+</html>
